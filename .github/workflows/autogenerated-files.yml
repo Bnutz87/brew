@@ -11,6 +11,7 @@ on:
       - Library/Homebrew/cmd/**
       - Library/Homebrew/dev-cmd/**
       - Library/Homebrew/cli/parser.rb
+      - Library/Homebrew/cli/parser/**
       - Library/Homebrew/completions.rb
       - Library/Homebrew/completions/**
       - Library/Homebrew/env_config.rb
