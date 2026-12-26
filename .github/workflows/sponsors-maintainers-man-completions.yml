@@ -13,6 +13,7 @@ on:
       - Library/Homebrew/completions/**
       - Library/Homebrew/manpages/**
       - Library/Homebrew/cli/parser.rb
+      - Library/Homebrew/cli/parser/**
       - Library/Homebrew/completions.rb
       - Library/Homebrew/env_config.rb
       - Library/Homebrew/env_config/**

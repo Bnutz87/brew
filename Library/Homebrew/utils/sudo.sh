@@ -18,7 +18,7 @@ homebrew-sudo-available()
   fi
 
   # Keep detection in sync with Homebrew/install's install.sh.
-  # Used by SystemCommand.sudo_available? in system_command.rb.
+  # Used by SystemCommand.sudo_available? in system_command/execution.rb.
   if [[ ! -x "${SUDO}" ]]
   then
     export HOMEBREW_NO_SUDO=1
